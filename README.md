@@ -122,16 +122,6 @@ Computer Science Final Year student, building backend services, data pipelines a
 
 <br>
 
-<h2 align="center">⌜ 🐍 Contribution Snake ⌟</h2>
-
-<div align="center">
-
-![snake gif](https://github.com/saikrish-code/saikrish-code/blob/output/github-contribution-grid-snake-dark.svg)
-
-</div>
-
-<br>
-
 <h2 align="center">⌜ Connect ⌟</h2>
 
 <div align="center">
