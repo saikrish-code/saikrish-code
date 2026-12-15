@@ -1,143 +1,76 @@
 <div align="center">
-  <img src="./banner-sai.svg" width="100%" alt="Banner Sai Krishna S" />
+  <img src="./banner-sai.svg" width="100%" alt="Sai Krishna S" />
 </div>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1000&color=E4E4E4&center=true&vCenter=true&width=720&height=45&lines=Final-year+CS+%40+Bengaluru;Node.js+%E2%80%A2+Python+%E2%80%A2+Java+%E2%80%A2+GenAI;while(alive)+%7B+build();+ship();+%7D" alt="Typing SVG" />
+### Final-year Computer Science student · Bengaluru
+**I build LLM-powered applications, backend services and data pipelines in Python and TypeScript.**
 
-<br>
-
-</div>
-
-<br>
-
-<h2 align="center">⌜ Know About Me ⌟</h2>
-
-<table>
-<tr>
-<td width="65%" valign="top">
-
-<br>
-
-**Hey, I'm Sai.**
-
-Computer Science Final Year student, building backend services, data pipelines and AI-powered tools. I like to build systems that impact and help in bringing about a change.
-
-- 🎓 Final-year B.Tech, graduating July 2027
-- 🎯 Looking for **Full stack/Backend, Data Engineering and GenAI** internships
-- ⚙️ Building APIs, streaming pipelines and multi-agent systems
-- 🧠 Working through DSA, system design and cloud fundamentals
-
-</td>
-<td width="35%" align="center" valign="middle">
-
-<img src="./ascii-anime.svg" width="100%" alt="ascii anime art" />
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<h2 align="center">⌜ Top Projects ⌟ <sub><sup>(built to solve real problems)</sup></sub></h2>
-
-<div align="center">
-
-<table>
-<tr>
-<td align="right">
-<a href="https://github.com/saikrish-code/Streamline-Analytics">
-<img src="https://img.shields.io/badge/%F0%9F%93%8A%20STREAMLINE--ANALYTICS-0d1117?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-</td>
-<td align="left">E-commerce analytics pipeline: streaming ingestion, data-quality gates, dbt, Dagster, churn model.</td>
-</tr>
-<tr>
-<td align="right">
-<a href="https://github.com/saikrish-code/CrewDesk">
-<img src="https://img.shields.io/badge/%F0%9F%A4%96%20CREWDESK-0d1117?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-</td>
-<td align="left">Multi-agent research system with planner, researcher, writer and critic agents on LangGraph.</td>
-</tr>
-<tr>
-<td align="right">
-<a href="https://github.com/saikrish-code/Talentrix">
-<img src="https://img.shields.io/badge/%F0%9F%8E%AF%20TALENTRIX-0d1117?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-</td>
-<td align="left">AI recruitment platform: resume parsing, semantic matching, interview scorecards.</td>
-</tr>
-<tr>
-<td align="right">
-<a href="https://github.com/saikrish-code/Github-Repo-AI-using-RAG">
-<img src="https://img.shields.io/badge/%F0%9F%93%9C%20REPOSAGE-0d1117?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-</td>
-<td align="left">Ask questions about any GitHub repository: hybrid retrieval, citation-backed answers.</td>
-</tr>
-<tr>
-<td align="right">
-<a href="https://github.com/saikrish-code/Spendflow">
-<img src="https://img.shields.io/badge/%F0%9F%92%B8%20SPENDFLOW-0d1117?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-</td>
-<td align="left">Spend management dashboard with KPI charts, approval workflows and an AI copilot over live data.</td>
-</tr>
-</table>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0077B5)](https://www.linkedin.com/in/sai-krishna-suresh/)
+[![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=D14836)](mailto:saikrishsja@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/saikrish05)
 
 </div>
-
-<br>
-
-<h2 align="center">⌜ ⛧ Languages · Frameworks · Tools ⛧ ⌟</h2>
-
-<div align="center">
-
-![Skills](https://skillicons.dev/icons?i=ts,js,py,java,nodejs,react,nextjs,express,fastapi,spring,postgres,redis,kafka,docker,git,github,linux,vscode&theme=dark&perline=9)
-
-<br>
-
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-0d1117?style=for-the-badge&logo=springboot&logoColor=6DB33F)
-![Kafka](https://img.shields.io/badge/Kafka-0d1117?style=for-the-badge&logo=apachekafka&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-0d1117?style=for-the-badge&logoColor=white)
-
-</div>
-
-<br>
-
-<h2 align="center">⌜ 📊 GitHub Stats ⌟</h2>
-
-<div align="center">
-
-<img height="170em" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=saikrish-code&show_icons=true&theme=github_dark&bg_color=0d1117&hide_border=true&icon_color=8b5cf6&title_color=e4e4e4" />
-<img height="170em" src="https://github-readme-streak-stats.herokuapp.com/?user=saikrish-code&theme=github-dark-blue&background=0d1117&hide_border=true&ring=8b5cf6&fire=8b5cf6&currStreakLabel=e4e4e4" />
-
-<br><br>
-
-<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=saikrish-code&bg_color=0d1117&color=e4e4e4&line=8b5cf6&point=ffffff&area=true&hide_border=true&custom_title=Sai's%20Contribution%20Graph" />
-
-</div>
-
-<br>
-
-<h2 align="center">⌜ Connect ⌟</h2>
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=0077B5)](https://www.linkedin.com/in/sai-krishna-suresh/)
-[![Gmail](https://img.shields.io/badge/GMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=D14836)](mailto:saikrishsja@gmail.com)
-[![GitHub](https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saikrish-code)
-
-</div>
-
-<br>
-
-<div align="center">
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1a1a2e&height=120&section=footer" width="100%" />
+## About
+
+I'm Sai Krishna S, a final-year B.Tech Computer Science student, graduating in July 2027.
+
+I work mostly on applications built around LLM APIs: retrieval-augmented generation, tool-calling assistants and multi-agent workflows. I care about whether these systems are actually correct, so my projects include evaluation, citations back to the source, and refusal when the evidence isn't there.
+
+- 🎯 **Looking for:** AI/GenAI, backend and full-stack internships
+- 🧠 **Currently:** sharpening DSA (300+ LeetCode problems), system design and cloud fundamentals
+- 📫 **Reach me:** [saikrishsja@gmail.com](mailto:saikrishsja@gmail.com)
+
+---
+
+## Featured Projects
+
+| Project | What it does | Stack | Links |
+|---|---|---|---|
+| **CiteRAG** | Answers questions over research papers with page-level citations, and refuses when the evidence is insufficient. Works across five LLM APIs; retrieval MRR improved from 0.70 to 0.87 through ablation testing. | Python · FastAPI · PostgreSQL · Sentence-Transformers · OpenAI / Gemini / Groq / DeepSeek / Ollama | [Code](https://github.com/saikrish-code/CiteRAG) · [Demo](https://drive.google.com/file/d/18j_iqulOEhVZ3AXWxxrG--_iU4vR5aTX/view) |
+| **SpendFlow** | Spend-management platform for bills, approvals and reimbursements, with a streaming AI copilot restricted to typed tool calls so every answer comes from live data. | TypeScript · Next.js · PostgreSQL · React Native · Playwright | [Code](https://github.com/saikrish-code/Spendflow) · [Live](https://web-pi-pearl-22.vercel.app/dashboard) |
+| **CrewDesk** | Multi-agent research system with planner, researcher, writer and critic agents. | Python · LangGraph | [Code](https://github.com/saikrish-code/CrewDesk) |
+| **RepoSage** | Ask questions about any GitHub repository and get answers linked to the exact source files, using hybrid retrieval. | Python · FastAPI · Qdrant · Celery · Redis · Next.js · Docker | [Code](https://github.com/saikrish-code/Github-Repo-AI-using-RAG) |
+| **Talentrix** | AI recruitment platform: resume parsing, semantic matching and interview scorecards. | | [Code](https://github.com/saikrish-code/Talentrix) |
+| **Streamline Analytics** | E-commerce analytics pipeline with streaming ingestion, data-quality gates, dbt models, Dagster orchestration and a weekly-retrained churn model. | Python · Kafka · dbt · Dagster · Great Expectations · FastAPI | [Code](https://github.com/saikrish-code/Streamline-Analytics) · [Live](https://streamline-analytics-dashboard.vercel.app/) |
+| **Medi-Parse** | Extracts fields from invoice and claim-form scans and PDFs, returning confidence scores and validation flags. | Python · FastAPI · RapidOCR · scikit-learn | [Code](https://github.com/saikrish-code/Medi-Parse) |
+
+---
+
+## Tech Stack
+
+<div align="center">
+
+**Languages & Frameworks**
+
+![Skills](https://skillicons.dev/icons?i=py,ts,js,java,nodejs,react,nextjs,express,fastapi&theme=dark)
+
+**Data & Infrastructure**
+
+![Skills](https://skillicons.dev/icons?i=postgres,redis,kafka,docker,git,github,vscode&theme=dark)
+
+**AI & LLMs**
+
+![OpenAI](https://img.shields.io/badge/OpenAI-0d1117?style=for-the-badge&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-0d1117?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
+![Ollama](https://img.shields.io/badge/Ollama-0d1117?style=for-the-badge&logo=ollama&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-0d1117?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+![LangGraph](https://img.shields.io/badge/LangGraph-0d1117?style=for-the-badge&logo=langchain&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-0d1117?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
+
+</div>
+
+---
+
+## GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=saikrish-code&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saikrish-code&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
 
 </div>
