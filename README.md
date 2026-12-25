@@ -32,10 +32,11 @@ Click a project name to open the live app.
 
 | Project | What it does | Stack | Links |
 |---|---|---|---|
+| **[Switchyard](https://switchyard-eosin.vercel.app)** | Self-hostable feature-flag and gradual-rollout service with per-environment targeting, deterministic percentage rollouts, version-conflict detection on writes, and an audit trail where any change can be reverted. | JavaScript · Node.js · Express · MongoDB · React · Vitest · Playwright | [Code](https://github.com/saikrish-code/Switchyard) |
 | **[CiteRAG](https://frontend-sooty-three-90.vercel.app)** | Answers questions over research papers with page-level citations, and refuses when the evidence is insufficient. Works with four LLM providers; retrieval MRR improved from 0.70 to 0.87 through ablation testing. | Python · FastAPI · Next.js · PostgreSQL · ChromaDB · Sentence-Transformers | [Code](https://github.com/saikrish-code/Cite) · [Video](https://drive.google.com/file/d/18j_iqulOEhVZ3AXWxxrG--_iU4vR5aTX/view) |
 | **[Talentrix](https://talentrix-nu.vercel.app)** | Recruitment platform that parses resumes, scores candidates against a job with plain-language reasons, and runs an 8-stage hiring pipeline with structured interview scorecards. Hiring decisions stay human-in-the-loop. | TypeScript · Next.js · NestJS · PostgreSQL + pgvector · Prisma · Turborepo | [Code](https://github.com/saikrish-code/Talentrix) |
 | **[SpendFlow](https://web-pi-pearl-22.vercel.app/dashboard)** | Spend-management web and mobile app for bills, approvals and reimbursements, with a streaming AI copilot that looks up figures through typed tool calls and links the bills it mentions. | TypeScript · Next.js · React Native (Expo) · Zod · Groq · Playwright | [Code](https://github.com/saikrish-code/Spendflow) |
-| **[RepoSage](https://reposage-web-delta.vercel.app)** | Ask questions about any public GitHub repository and get answers that cite the exact files and lines, using combined keyword and vector search. | Python · FastAPI · Next.js · Qdrant · Celery · Redis · Docker | [Code](https://github.com/saikrish-code/Github-Repo-AI-using-RAG) |
+| **[SecureID](https://secureid-smoky.vercel.app)** | REST API for an identity-document registry: staff issue, verify and revoke documents under role-based access, and those actions are recorded in an audit log. Runs on fake data only. | Java 21 · Spring Boot · Spring Security (JWT) · PostgreSQL · Flyway · Testcontainers · Docker | [Code](https://github.com/saikrish-code/SecureID) |
 
 ---
 
