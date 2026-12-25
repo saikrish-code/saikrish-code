@@ -69,7 +69,8 @@ Click a project name to open the live app.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=saikrish-code&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saikrish-code&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" />
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saikrish-code&theme=github_dark" alt="Contributions over the last year" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=saikrish-code&theme=github_dark" alt="Top languages by repository" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=saikrish-code&theme=github_dark" alt="Top languages by commit" />
 
 </div>
