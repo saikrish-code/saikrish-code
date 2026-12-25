@@ -28,15 +28,14 @@ I work mostly on applications built around LLM APIs: retrieval-augmented generat
 
 ## Featured Projects
 
+Click a project name to open the live app.
+
 | Project | What it does | Stack | Links |
 |---|---|---|---|
-| **CiteRAG** | Answers questions over research papers with page-level citations, and refuses when the evidence is insufficient. Works across five LLM APIs; retrieval MRR improved from 0.70 to 0.87 through ablation testing. | Python · FastAPI · PostgreSQL · Sentence-Transformers · OpenAI / Gemini / Groq / DeepSeek / Ollama | [Code](https://github.com/saikrish-code/CiteRAG) · [Demo](https://drive.google.com/file/d/18j_iqulOEhVZ3AXWxxrG--_iU4vR5aTX/view) |
-| **Talentrix** | AI recruitment platform that parses resumes, ranks candidates against a job using vector similarity with plain-language LLM fit explanations, and runs a 7-stage hiring pipeline with structured interview scorecards. Hiring decisions stay human-in-the-loop. Works across OpenAI, Claude, Gemini, Azure OpenAI and Ollama. | TypeScript · Next.js · NestJS · PostgreSQL + pgvector · Prisma · Turborepo | [Code](https://github.com/saikrish-code/Talentrix) |
-| **SpendFlow** | Spend-management platform for bills, approvals and reimbursements, with a streaming AI copilot restricted to typed tool calls so every answer comes from live data. | TypeScript · Next.js · PostgreSQL · React Native · Playwright | [Code](https://github.com/saikrish-code/Spendflow) · [Live](https://web-pi-pearl-22.vercel.app/dashboard) |
-| **CrewDesk** | Multi-agent research system with planner, researcher, writer and critic agents. | Python · LangGraph | [Code](https://github.com/saikrish-code/CrewDesk) |
-| **RepoSage** | Ask questions about any GitHub repository and get answers linked to the exact source files, using hybrid retrieval. | Python · FastAPI · Qdrant · Celery · Redis · Next.js · Docker | [Code](https://github.com/saikrish-code/Github-Repo-AI-using-RAG) |
-| **Streamline Analytics** | E-commerce analytics pipeline with streaming ingestion, data-quality gates, dbt models, Dagster orchestration and a weekly-retrained churn model. | Python · Kafka · dbt · Dagster · Great Expectations · FastAPI | [Code](https://github.com/saikrish-code/Streamline-Analytics) · [Live](https://streamline-analytics-dashboard.vercel.app/) |
-| **Medi-Parse** | Extracts fields from invoice and claim-form scans and PDFs, returning confidence scores and validation flags. | Python · FastAPI · RapidOCR · scikit-learn | [Code](https://github.com/saikrish-code/Medi-Parse) |
+| **[CiteRAG](https://frontend-sooty-three-90.vercel.app)** | Answers questions over research papers with page-level citations, and refuses when the evidence is insufficient. Works with four LLM providers; retrieval MRR improved from 0.70 to 0.87 through ablation testing. | Python · FastAPI · Next.js · PostgreSQL · ChromaDB · Sentence-Transformers | [Code](https://github.com/saikrish-code/Cite) · [Video](https://drive.google.com/file/d/18j_iqulOEhVZ3AXWxxrG--_iU4vR5aTX/view) |
+| **[Talentrix](https://talentrix-nu.vercel.app)** | Recruitment platform that parses resumes, scores candidates against a job with plain-language reasons, and runs an 8-stage hiring pipeline with structured interview scorecards. Hiring decisions stay human-in-the-loop. | TypeScript · Next.js · NestJS · PostgreSQL + pgvector · Prisma · Turborepo | [Code](https://github.com/saikrish-code/Talentrix) |
+| **[SpendFlow](https://web-pi-pearl-22.vercel.app/dashboard)** | Spend-management web and mobile app for bills, approvals and reimbursements, with a streaming AI copilot that looks up figures through typed tool calls and links the bills it mentions. | TypeScript · Next.js · React Native (Expo) · Zod · Groq · Playwright | [Code](https://github.com/saikrish-code/Spendflow) |
+| **[RepoSage](https://reposage-web-delta.vercel.app)** | Ask questions about any public GitHub repository and get answers that cite the exact files and lines, using combined keyword and vector search. | Python · FastAPI · Next.js · Qdrant · Celery · Redis · Docker | [Code](https://github.com/saikrish-code/Github-Repo-AI-using-RAG) |
 
 ---
 
